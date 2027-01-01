@@ -16,6 +16,7 @@ import entranceHallAsset from "@/assets/entrance-hall.jpg.asset.json";
 import entranceLogoAsset from "@/assets/entrance-logo.jpg.asset.json";
 import heroPosterAsset from "@/assets/hero-poster.jpg.asset.json";
 import heroRooftopAsset from "@/assets/hero-rooftop.mp4.asset.json";
+import gourmetSageLogoAsset from "@/assets/gourmet-sage-logo.png.asset.json";
 import hibiscusEmberAsset from "@/assets/hibiscus-ember-clear.webp.asset.json";
 import kitchenFlamePosterAsset from "@/assets/kitchen-flame-poster.jpg.asset.json";
 import kitchenFlameAsset from "@/assets/kitchen-flame.mp4.asset.json";
@@ -58,6 +59,7 @@ export const img = {
   entranceHall: { src: entranceHallAsset.url, w: 720, h: 1280 },
   entranceLogo: { src: entranceLogoAsset.url, w: 574, h: 1020 },
   heroPoster: { src: heroPosterAsset.url, w: 720, h: 1280 },
+  gourmetSageLogo: { src: gourmetSageLogoAsset.url, w: 160, h: 147 },
   hibiscusEmber: { src: hibiscusEmberAsset.url, w: 1104, h: 1472 },
   kitchenFlamePoster: { src: kitchenFlamePosterAsset.url, w: 720, h: 1280 },
   labnehFigCheesecake: { src: labnehFigCheesecakeAsset.url, w: 1200, h: 900 },

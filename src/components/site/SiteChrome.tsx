@@ -3,6 +3,7 @@ import { Instagram, Menu as MenuIcon, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { Picture } from "@/components/site/Media";
 import { img } from "@/lib/media";
 import { site, whatsappUrl } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -211,6 +212,23 @@ export function SiteFooter() {
               <Phone className="size-4" /> {site.phoneDisplay}
             </a>
           </nav>
+        </div>
+        <div className="mt-12 flex flex-col items-center gap-4 border-t pt-10 text-center">
+          <p className="eyebrow text-muted-foreground">{site.consultant.credit}</p>
+          <a
+            href={site.consultant.instagram}
+            target="_blank"
+            rel="noreferrer"
+            className="flex flex-col items-center gap-2 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            aria-label="Gourmet Sage on Instagram"
+          >
+            <Picture
+              image={img.gourmetSageLogo}
+              alt="Gourmet Sage"
+              className="h-auto w-24 invert"
+            />
+            <span className="flex min-h-11 items-center text-sm text-muted-foreground">{site.consultant.handle}</span>
+          </a>
         </div>
       </div>
     </footer>
