@@ -94,14 +94,20 @@ const swipe =
   "no-scrollbar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 lg:mx-0 lg:grid lg:gap-8 lg:overflow-visible lg:px-0";
 const card = "w-[76%] shrink-0 snap-center sm:w-[46%] lg:w-auto";
 
-function DishCard({ item }: { item: FoodItem }) {
+function DishCard({ item, featured = false }: { item: FoodItem; featured?: boolean }) {
   return (
-    <article className={card}>
+    <article className={featured ? "w-[88%] shrink-0 snap-center lg:w-auto" : card}>
       {item.photo ? (
         <Picture
           image={img[item.photo]}
           alt={`${item.name} at Mykonos Street`}
-          className="aspect-4/3 w-full rounded-sm border object-cover"
+          className={
+            featured
+              ? item.photo === "stickyChickenBites"
+                ? "aspect-4/3 w-full rounded-sm border object-cover object-[center_80%]"
+                : "h-auto w-full rounded-sm border"
+              : "aspect-4/3 w-full rounded-sm border object-cover"
+          }
         />
       ) : null}
       <h3 className="mt-4 flex items-center gap-2 text-lg text-foreground">
@@ -219,9 +225,9 @@ function Home() {
             />
           </Reveal>
           <Reveal>
-            <div className={`${swipe} lg:grid-cols-2`}>
+            <div className={`${swipe} lg:grid-cols-1`}>
               {SHARED.map((item) => (
-                <DishCard key={item.name} item={item} />
+                <DishCard key={item.name} item={item} featured />
               ))}
             </div>
             <Picture
