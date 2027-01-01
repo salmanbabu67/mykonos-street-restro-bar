@@ -32,7 +32,7 @@ import rasElHanoutLambChopsAsset from "@/assets/ras-el-hanout-lamb-chops-clear.w
 import rooftopDayAsset from "@/assets/rooftop-day.jpg.asset.json";
 import signWallAsset from "@/assets/sign-wall.jpg.asset.json";
 import stickyChickenBitesAsset from "@/assets/sticky-chicken-bites-clear.webp.asset.json";
-import stickyDatePuddingAsset from "@/assets/sticky-date-pudding.jpg.asset.json";
+import stickyDatePuddingAsset from "@/assets/sticky-date-pudding-clear.webp.asset.json";
 import tableSettingPosterAsset from "@/assets/table-setting-poster.jpg.asset.json";
 import tableSettingAsset from "@/assets/table-setting.mp4.asset.json";
 
@@ -73,7 +73,7 @@ export const img = {
   rooftopDay: { src: rooftopDayAsset.url, w: 574, h: 1020 },
   signWall: { src: signWallAsset.url, w: 816, h: 1020 },
   stickyChickenBites: { src: stickyChickenBitesAsset.url, w: 1472, h: 1104 },
-  stickyDatePudding: { src: stickyDatePuddingAsset.url, w: 1200, h: 405 },
+  stickyDatePudding: { src: stickyDatePuddingAsset.url, w: 1472, h: 1104 },
   tableSettingPoster: { src: tableSettingPosterAsset.url, w: 720, h: 1280 },
 } satisfies Record<string, Img>;
 
