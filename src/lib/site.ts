@@ -8,8 +8,6 @@ export const site = {
   instagram: "https://www.instagram.com/mykonosstreetcbe/",
   consultant: {
     credit: "Curated by Restobar Consultant",
-    handle: "@gourmetsage",
-    instagram: "https://www.instagram.com/gourmetsage/",
   },
   mapLink: "https://www.google.com/maps/place/Mykonos+Street/data=!4m2!3m1!1s0x0:0x1c52d08002b58ea3?sa=X&ved=1t:2428&ictx=111",
   mapEmbed:

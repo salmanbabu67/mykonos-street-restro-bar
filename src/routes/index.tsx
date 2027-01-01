@@ -177,6 +177,14 @@ function Home() {
               Mediterranean roots. Global influences. One street, many flavours.
             </p>
           </SectionHeading>
+          <div className="mt-8 border-t border-primary/20 pt-6">
+            <div className="flex items-center gap-5">
+              <Picture image={img.gourmetSageLogo} alt="Gourmet Sage" className="h-auto w-20 shrink-0" />
+              <span className="min-w-0">
+                <span className="block text-sm text-muted-foreground">{site.consultant.credit}</span>
+              </span>
+            </div>
+          </div>
         </Reveal>
       </section>
 
