@@ -121,11 +121,6 @@ function MenuPage() {
         <p>All prices are in Indian Rupees. Taxes extra, as applicable.</p>
       </SectionHeading>
 
-      <div className="mt-8 flex flex-col items-center gap-3 border-y border-primary/20 py-6 text-center">
-        <Picture image={img.gourmetSageLogo} alt="Gourmet Sage" className="h-auto w-20" />
-        <p className="text-sm text-muted-foreground">{site.consultant.credit}</p>
-      </div>
-
       <div role="tablist" aria-label="Menu" className="mt-8 inline-flex rounded-full border border-primary p-1">
         {(["food", "bar"] as const).map((t) => (
           <button
@@ -251,6 +246,10 @@ function MenuPage() {
               ))}
           <p className="text-base text-muted-foreground">Taxes extra, as applicable.</p>
         </div>
+      </div>
+      <div className="mt-12 flex flex-col items-center gap-3 border-t border-primary/20 pt-8 text-center">
+        <Picture image={img.gourmetSageLogo} alt="Gourmet Sage" className="h-auto w-20" />
+        <p className="text-sm text-muted-foreground">{site.consultant.credit}</p>
       </div>
     </div>
   );
