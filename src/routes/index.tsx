@@ -104,13 +104,10 @@ function DishCard({ item }: { item: FoodItem }) {
           className="aspect-4/3 w-full rounded-sm border object-cover"
         />
       ) : null}
-      <div className="mt-4 grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3">
-        <h3 className="flex items-center gap-2 text-lg text-foreground">
-          {item.diet !== "both" ? <DietMark diet={item.diet} /> : null}
-          <span className="min-w-0">{item.name}</span>
-        </h3>
-        <p className="text-primary">₹{item.price}</p>
-      </div>
+      <h3 className="mt-4 flex items-center gap-2 text-lg text-foreground">
+        {item.diet !== "both" ? <DietMark diet={item.diet} /> : null}
+        <span className="min-w-0">{item.name}</span>
+      </h3>
       {item.desc ? <p className="mt-2 text-base text-muted-foreground">{item.desc}</p> : null}
     </article>
   );
@@ -251,7 +248,6 @@ function Home() {
             <DishCard key={item.name} item={item} />
           ))}
         </Reveal>
-        <p className="mt-8 text-sm text-muted-foreground">Prices in Indian Rupees. Taxes extra.</p>
       </section>
 
       {/* 6. Signature drinks: the page turns to evening */}
@@ -270,10 +266,7 @@ function Home() {
                     alt={`${drink.name} cocktail at Mykonos Street`}
                     className="arch aspect-3/4 w-full border object-cover"
                   />
-                  <div className="mt-4 grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3">
-                    <h3 className="text-lg">{drink.name}</h3>
-                    {item ? <p className="text-primary">₹{item.price}</p> : null}
-                  </div>
+                  <h3 className="mt-4 text-lg">{drink.name}</h3>
                   <p className="mt-1 text-terracotta italic">“{drink.line}”</p>
                   {item?.desc ? (
                     <p className="mt-2 text-base text-muted-foreground">{item.desc}</p>
