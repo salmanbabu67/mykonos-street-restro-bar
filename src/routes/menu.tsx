@@ -16,6 +16,7 @@ import {
   type FoodItem,
 } from "@/lib/menu-data";
 import { cn } from "@/lib/utils";
+import { site } from "@/lib/site";
 
 interface MenuSearch {
   tab?: "bar";
@@ -119,6 +120,11 @@ function MenuPage() {
       <SectionHeading as="h1" eyebrow="Mediterranean and beyond" title="The menu">
         <p>All prices are in Indian Rupees. Taxes extra, as applicable.</p>
       </SectionHeading>
+
+      <div className="mt-8 flex flex-col items-center gap-3 border-y border-primary/20 py-6 text-center">
+        <Picture image={img.gourmetSageLogo} alt="Gourmet Sage" className="h-auto w-20" />
+        <p className="text-sm text-muted-foreground">{site.consultant.credit}</p>
+      </div>
 
       <div role="tablist" aria-label="Menu" className="mt-8 inline-flex rounded-full border border-primary p-1">
         {(["food", "bar"] as const).map((t) => (

@@ -178,7 +178,7 @@ function Home() {
             </p>
           </SectionHeading>
           <div className="mt-8 border-t border-primary/20 pt-6">
-            <div className="flex items-center gap-5">
+            <div className="flex flex-col items-center gap-3 text-center">
               <Picture image={img.gourmetSageLogo} alt="Gourmet Sage" className="h-auto w-20 shrink-0" />
               <span className="min-w-0">
                 <span className="block text-sm text-muted-foreground">{site.consultant.credit}</span>
