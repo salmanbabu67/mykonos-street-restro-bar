@@ -6,7 +6,7 @@ import artLemonOliveAsset from "@/assets/art-lemon-olive.jpg.asset.json";
 import artRooftopSketchAsset from "@/assets/art-rooftop-sketch.jpg.asset.json";
 import baklavaTresLechesAsset from "@/assets/baklava-tres-leches.jpg.asset.json";
 import barCounterAsset from "@/assets/bar-counter.jpg.asset.json";
-import barrelAndSaltAsset from "@/assets/barrel-and-salt.jpg.asset.json";
+import barrelAndSaltAsset from "@/assets/barrel-and-salt-clear.webp.asset.json";
 import blueStaircaseAsset from "@/assets/blue-staircase.jpg.asset.json";
 import chocolateLavaCakeAsset from "@/assets/chocolate-lava-cake.jpg.asset.json";
 import djNightVideoPosterAsset from "@/assets/dj-night-video-poster.jpg.asset.json";
@@ -16,7 +16,7 @@ import entranceHallAsset from "@/assets/entrance-hall.jpg.asset.json";
 import entranceLogoAsset from "@/assets/entrance-logo.jpg.asset.json";
 import heroPosterAsset from "@/assets/hero-poster.jpg.asset.json";
 import heroRooftopAsset from "@/assets/hero-rooftop.mp4.asset.json";
-import hibiscusEmberAsset from "@/assets/hibiscus-ember.jpg.asset.json";
+import hibiscusEmberAsset from "@/assets/hibiscus-ember-clear.webp.asset.json";
 import kitchenFlamePosterAsset from "@/assets/kitchen-flame-poster.jpg.asset.json";
 import kitchenFlameAsset from "@/assets/kitchen-flame.mp4.asset.json";
 import labnehFigCheesecakeAsset from "@/assets/labneh-fig-cheesecake.jpg.asset.json";
@@ -24,8 +24,8 @@ import lampsDuskAsset from "@/assets/lamps-dusk.jpg.asset.json";
 import lemonBasilPannaCottaAsset from "@/assets/lemon-basil-panna-cotta.jpg.asset.json";
 import logoBlueAsset from "@/assets/logo-blue.png.asset.json";
 import logoWhiteAsset from "@/assets/logo-white.png.asset.json";
-import lycheeEmberAsset from "@/assets/lychee-ember.jpg.asset.json";
-import mykonosGoldAsset from "@/assets/mykonos-gold.jpg.asset.json";
+import lycheeEmberAsset from "@/assets/lychee-ember-clear.webp.asset.json";
+import mykonosGoldAsset from "@/assets/mykonos-gold-clear.webp.asset.json";
 import nightSeatingAsset from "@/assets/night-seating.jpg.asset.json";
 import pergolaSeatingAsset from "@/assets/pergola-seating.jpg.asset.json";
 import rasElHanoutLambChopsAsset from "@/assets/ras-el-hanout-lamb-chops-clear.webp.asset.json";
@@ -50,7 +50,7 @@ export const img = {
   artRooftopSketch: { src: artRooftopSketchAsset.url, w: 1400, h: 1249 },
   baklavaTresLeches: { src: baklavaTresLechesAsset.url, w: 1200, h: 630 },
   barCounter: { src: barCounterAsset.url, w: 574, h: 1020 },
-  barrelAndSalt: { src: barrelAndSaltAsset.url, w: 936, h: 556 },
+  barrelAndSalt: { src: barrelAndSaltAsset.url, w: 1104, h: 1472 },
   blueStaircase: { src: blueStaircaseAsset.url, w: 574, h: 1020 },
   chocolateLavaCake: { src: chocolateLavaCakeAsset.url, w: 1200, h: 630 },
   djNightVideoPoster: { src: djNightVideoPosterAsset.url, w: 720, h: 1280 },
@@ -58,15 +58,15 @@ export const img = {
   entranceHall: { src: entranceHallAsset.url, w: 720, h: 1280 },
   entranceLogo: { src: entranceLogoAsset.url, w: 574, h: 1020 },
   heroPoster: { src: heroPosterAsset.url, w: 720, h: 1280 },
-  hibiscusEmber: { src: hibiscusEmberAsset.url, w: 936, h: 585 },
+  hibiscusEmber: { src: hibiscusEmberAsset.url, w: 1104, h: 1472 },
   kitchenFlamePoster: { src: kitchenFlamePosterAsset.url, w: 720, h: 1280 },
   labnehFigCheesecake: { src: labnehFigCheesecakeAsset.url, w: 1200, h: 900 },
   lampsDusk: { src: lampsDuskAsset.url, w: 574, h: 1020 },
   lemonBasilPannaCotta: { src: lemonBasilPannaCottaAsset.url, w: 1200, h: 630 },
   logoBlue: { src: logoBlueAsset.url, w: 465, h: 112 },
   logoWhite: { src: logoWhiteAsset.url, w: 465, h: 112 },
-  lycheeEmber: { src: lycheeEmberAsset.url, w: 936, h: 615 },
-  mykonosGold: { src: mykonosGoldAsset.url, w: 936, h: 600 },
+  lycheeEmber: { src: lycheeEmberAsset.url, w: 1104, h: 1472 },
+  mykonosGold: { src: mykonosGoldAsset.url, w: 1104, h: 1472 },
   nightSeating: { src: nightSeatingAsset.url, w: 574, h: 1020 },
   pergolaSeating: { src: pergolaSeatingAsset.url, w: 574, h: 1020 },
   rasElHanoutLambChops: { src: rasElHanoutLambChopsAsset.url, w: 1472, h: 1104 },
