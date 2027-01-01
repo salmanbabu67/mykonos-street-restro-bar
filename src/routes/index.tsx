@@ -383,13 +383,15 @@ function Home() {
             />
           </Reveal>
           <Reveal>
-            <iframe
-              title="Map showing Mykonos Street at Ginger Hotel, Avinashi Road, Coimbatore"
-              src={site.mapEmbed}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="arch aspect-3/4 w-full border border-primary lg:aspect-4/5"
-            />
+            <div className="arch relative aspect-3/4 w-full overflow-hidden border border-primary bg-muted lg:aspect-4/5">
+              <iframe
+                title="Map showing Mykonos Street at Ginger Hotel, Avinashi Road, Coimbatore"
+                src={site.mapEmbed}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="absolute inset-0 block h-full w-full border-0"
+              />
+            </div>
           </Reveal>
         </div>
       </section>

@@ -6,9 +6,9 @@ export const site = {
   phoneTel: "+917397778030",
   whatsappNumber: "917397778030",
   instagram: "https://www.instagram.com/mykonosstreetcbe/",
-  mapLink: "https://maps.app.goo.gl/DnCNSC1P8TkLNfh7A",
+  mapLink: "https://www.google.com/maps/place/Mykonos+Street/data=!4m2!3m1!1s0x0:0x1c52d08002b58ea3?sa=X&ved=1t:2428&ictx=111",
   mapEmbed:
-    "https://www.google.com/maps?q=Ginger+Hotel+Avinashi+Road+Sitra+Coimbatore+641014&output=embed",
+    "https://www.google.com/maps?cid=2040922829372100259&output=embed",
   addressLines: [
     "Rooftop, Ginger Hotel",
     "574/2B2, 574/9, Avinashi Road",
