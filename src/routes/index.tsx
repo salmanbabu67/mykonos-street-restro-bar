@@ -383,13 +383,20 @@ function Home() {
             />
           </Reveal>
           <Reveal>
-            <div className="arch relative aspect-3/4 w-full overflow-hidden border border-primary bg-muted lg:aspect-4/5">
+            <div className="arch w-full overflow-hidden border border-primary bg-background">
+              <div className="flex aspect-2/1 flex-col items-center justify-end gap-2 px-8 pb-6 text-center lg:pb-8">
+                <MapPin className="size-6 text-terracotta" aria-hidden="true" />
+                <p className="font-display text-xl tracking-wide text-primary lg:text-2xl">
+                  {site.name}
+                </p>
+                <p className="eyebrow">Find us on the rooftop</p>
+              </div>
               <iframe
                 title="Map showing Mykonos Street at Ginger Hotel, Avinashi Road, Coimbatore"
                 src={site.mapEmbed}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="absolute inset-0 block h-full w-full border-0"
+                className="block aspect-square w-full border-0 lg:aspect-4/3"
               />
             </div>
           </Reveal>
