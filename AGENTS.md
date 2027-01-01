@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Venue facts (phone, address, hours, links) live only in `src/lib/site.ts`; pages read them from there so one edit updates the whole site.
+- The menu is data in `src/lib/menu-data.ts`, rendered as text; never ship menu images in place of it, so it stays searchable and filterable.
+- Photos and videos are CDN pointers in `src/assets`, listed with their sizes in `src/lib/media.ts`; render them with `Picture` and `LoopVideo` from `src/components/site/Media.tsx` so lazy-loading and reduced-motion rules apply everywhere.
+- Evening sections get the `night` class (defined in `src/styles.css`), which re-points the colour tokens to navy; do not hard-code dark colours.
+- Table reservations go to WhatsApp only (`src/lib/reservation.ts`); Experiences enquiries are stored and emailed to the owner through `src/lib/enquiries.functions.ts`.
