@@ -1,5 +1,5 @@
 import { Link, useLocation } from "@tanstack/react-router";
-import { CalendarCheck, Instagram, Menu as MenuIcon, MessageCircle, Phone, X } from "lucide-react";
+import { Instagram, Menu as MenuIcon, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -153,24 +153,6 @@ export function SiteHeader() {
         </div>
       ) : null}
     </>
-  );
-}
-
-// Phone only: Reserve, Call and WhatsApp always within reach.
-export function MobileBar() {
-  const item = "flex h-14 items-center justify-center gap-2 text-sm tracking-[0.12em] uppercase";
-  return (
-    <div className="night fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 divide-x border-t pb-[env(safe-area-inset-bottom)] lg:hidden">
-      <Link to="/reserve" className={cn(item, "bg-terracotta text-night")}>
-        <CalendarCheck className="size-4" /> Reserve
-      </Link>
-      <a href={`tel:${site.phoneTel}`} className={item}>
-        <Phone className="size-4" /> Call
-      </a>
-      <a href={whatsappUrl()} target="_blank" rel="noreferrer" className={item}>
-        <MessageCircle className="size-4" /> WhatsApp
-      </a>
-    </div>
   );
 }
 

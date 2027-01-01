@@ -12,7 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { MobileBar, SiteFooter, SiteHeader } from "../components/site/SiteChrome";
+import { SiteFooter, SiteHeader } from "../components/site/SiteChrome";
 
 function NotFoundComponent() {
   return (
@@ -130,14 +130,13 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <div className="pb-14 lg:pb-0">
+      <div>
         <SiteHeader />
         <main>
           <Outlet />
         </main>
         <SiteFooter />
       </div>
-      <MobileBar />
     </QueryClientProvider>
   );
 }
